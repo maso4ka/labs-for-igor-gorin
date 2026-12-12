@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html","k":"18"},{"l":"ru.nsu.ineverovich.task151"},{"l":"ru.nsu.ineverovich.task151.markdown"},{"l":"ru.nsu.ineverovich.task151.markdown.block"},{"l":"ru.nsu.ineverovich.task151.markdown.inline"}];updateSearchResults();
